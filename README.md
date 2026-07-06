@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Abdi Tilahun 👋
 
-<!--
-**abdi-tilahun/abdi-tilahun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+🎓 University student at Jimma University
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Passionate about Aerospace Science, Artificial Intelligence, Programming, and Scientific Research.
+
+📚 Currently learning Python, AI, Web Development, and Engineering.
+
+## Skills
+
+- HTML
+- CSS
+- JavaScript
+- Python (Learning)
+- Git & GitHub
+- Microsoft Office
+
+## Current Goals
+
+- Build real-world programming projects
+- Earn professional certifications
+- Contribute to open-source projects
+- Prepare for scholarships and internships
+- Become an Aerospace Engineer
+
+## Contact
+
+📧 Email: hopetile493@gmail.com
+
+Thank you for visiting my GitHub profile!
